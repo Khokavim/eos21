@@ -20,10 +20,10 @@
     "openzeppelin-solidity": "^1.12.0",
     "web3": "^1.0.0-beta.36"
   },
-  "scripts": {		  
+  "scripts": {
     "blackhole_test": "cd blackhole && truffle test",
     "oracle_test": "cd oracle && mocha",
-    "start": "nodejs ./eos21.js",
+    "start": "node init && nodejs ./eos21.js",
     "test": "npm run blackhole_test && npm run oracle_test"
   }
 }
